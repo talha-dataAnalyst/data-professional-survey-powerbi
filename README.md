@@ -6,10 +6,10 @@ An interactive, two-page business intelligence dashboard built in **Microsoft Po
 ## Dashboard Previews
 
 ### Page 1: Salary & Demographic Overview
-![Salary and Demographic Overview](page1.png)
+![Salary and Demographic Overview](page%201.png)
 
 ### Page 2: Career Entry & Tool Preferences
-![Career Entry and Tool Preferences](page2.png)
+![Career Entry and Tool Preferences](page%202.png)
 
 ## Key Insights & Metrics
 * **Demographics & Satisfaction:** Analyzed **630 respondents** with an average age of **29.9 years** and an average job happiness score of **5.7 / 10**.
@@ -22,10 +22,10 @@ An interactive, two-page business intelligence dashboard built in **Microsoft Po
 * **Interactive Filtering:** Added dynamic slicers for **Education Level**, **Country**, and **Gender** to enable self-service exploration.
 
 ## Files Included
-* `PowerBI Project Dashboard.pbix` — Complete two-page Power BI Desktop report.
+* `Data_Professional_Survey_Dashboard.pbix` — Complete two-page Power BI Desktop report.
 * `Power BI - Final Project.xlsx` — Underlying survey dataset used for the analysis.
-* `page1.png` & `page2.png` — High-resolution dashboard screenshots.
+* `page 1.png` & `page 2.png` — High-resolution dashboard screenshots.
 
 ## How to View
-1. Download `PowerBI Project Dashboard.pbix` from this repository.
+1. Download `Data_Professional_Survey_Dashboard.pbix` from this repository.
 2. Open it in **Microsoft Power BI Desktop** to interact with all slicers and visuals.
